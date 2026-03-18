@@ -1,0 +1,11 @@
+package inheritanceDemo;
+
+public class Gardner {
+	int Eid ;
+	String Ename ;
+	String Eadd ;
+	long Eph;
+	void toWork() {
+		System.out.println("To Work");
+	}
+}

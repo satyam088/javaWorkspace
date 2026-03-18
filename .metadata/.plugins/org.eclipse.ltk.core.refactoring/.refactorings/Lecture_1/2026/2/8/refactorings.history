@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;First_package.pureEncaptulation&apos; to &apos;pureEncapsulation&apos;&#x0A;- Original project: &apos;Lecture_1&apos;&#x0A;- Original element: &apos;First_package.pureEncaptulation&apos;&#x0A;- Renamed element: &apos;First_package.pureEncapsulation&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;pureEncaptulation&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;First_package{pureEncaptulation.java[pureEncaptulation" matchStrategy="1" name="pureEncapsulation" qualified="false" references="true" similarDeclarations="false" stamp="1771661478663" textual="false" version="1.0"/>
+</session>

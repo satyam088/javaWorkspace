@@ -1,0 +1,9 @@
+package inheritanceDemo;
+
+public class Starter {
+	public static void main(String agrs[]) {
+		Employee e = new Employee();
+		System.out.println("e.Ename");
+		e.toWork();
+	}
+}

@@ -1,0 +1,11 @@
+package inheritanceDemo;
+
+public class Teacher extends Employee{
+
+	Teacher(int Eid, String Ename, String Eadd, long Eph, long Esalary) {
+//		super(Eid, Ename, Eadd, Eph, Esalary);
+		System.out.println("HI FROM Teacher");
+		
+	}
+	
+}
