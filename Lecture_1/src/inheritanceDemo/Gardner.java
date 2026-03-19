@@ -8,4 +8,7 @@ public class Gardner  extends Employee{
 	void toPlant() {
 		System.out.println(Ename + " is planting trees");
 	}
+	void toWork() {
+		System.out.println("Gardner is planting...");
+	}
 }

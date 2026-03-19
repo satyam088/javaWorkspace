@@ -14,7 +14,7 @@ public class Employee {
 		 this.Esalary = Esalary;
 	}
 	void toWork() {
-		System.out.println("To Work");
+		System.out.println("Employee is Working...");
 	}
 	
 }

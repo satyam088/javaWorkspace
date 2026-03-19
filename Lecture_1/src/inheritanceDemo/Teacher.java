@@ -8,5 +8,8 @@ public class Teacher extends Employee{
 	void toTeach() {
 		System.out.println(Ename + " is Doing teaching job");
 	}
+	void toWork() {
+		System.out.println("Teacher is teaching...");
+	}
 	
 }

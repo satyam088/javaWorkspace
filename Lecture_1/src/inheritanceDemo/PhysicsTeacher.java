@@ -8,4 +8,8 @@ public class PhysicsTeacher extends Teacher {
 	void teachPhysics(){
 		System.out.println(Ename + " is Teaching physics.");
 	}
+	void toWork() {
+		System.out.println("Physics Teacher is teaching...");
+		super.toWork();
+	}
 }
