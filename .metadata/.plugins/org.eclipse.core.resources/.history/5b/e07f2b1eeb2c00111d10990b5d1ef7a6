@@ -1,0 +1,10 @@
+package multiThreading;
+
+public class ThreadDemo2 implements Runnable {
+
+	@Override
+	public void run() {
+				
+	}
+
+}

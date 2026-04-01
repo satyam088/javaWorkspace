@@ -1,7 +1,0 @@
-package inheritanceDemo;
-
-public class Gardner {
-	void toWork() {
-		System.out.println("To Work");
-	}
-}

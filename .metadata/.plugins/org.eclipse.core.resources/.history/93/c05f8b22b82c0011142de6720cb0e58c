@@ -1,0 +1,22 @@
+package exceptionhandling;
+
+public class Starter {
+	void div() throws ArithmeticException {
+		int[] arr = {1,2,3,45,90};
+		try {
+			System.out.println(10/0);
+//			System.out.println(arr[9]);
+		}catch(ArithmeticException e) {
+			System.out.println("Error aa gya oye");
+			throw e; // throw exception break{ catch }and goes to main 
+		}catch(Exception e){
+			System.out.println("GENERAL ERROR");
+		}finally {
+			System.out.println("HIIII");
+		}// finally will run no matter what before program terminates
+	}
+	public static void main(String args[]) {
+		Starter d1 = new Starter();
+		d1.div(); // it is not mandotary to handle the exception if it throws Run time exception (Uncheked exception)
+	}
+}

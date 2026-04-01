@@ -1,0 +1,10 @@
+package StringDemo;
+
+public class StringDemo1 {
+	char[] a = {'1','b','c'};
+	byte[] b = {97,98,99};
+	String s1 = "Hello";
+	String s2 = new String("Hello");
+	String s3 = new String("Hello");
+	
+}

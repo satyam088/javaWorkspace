@@ -1,0 +1,11 @@
+package multiThreading;
+
+public class ThreadDemo2 implements Runnable {
+
+	@Override
+	public void run() {
+			System.out.println("Form run method");
+	}
+	
+
+}

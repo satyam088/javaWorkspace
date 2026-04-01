@@ -1,7 +1,0 @@
-package inheritanceDemo;
-
-public class Teacher extends Employee{
-	void toWork() {
-		System.out.println("To Work");
-	}
-}

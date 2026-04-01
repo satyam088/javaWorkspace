@@ -1,0 +1,6 @@
+package exceptionhandling;
+
+public class CustomException  extends Exception{  // cheked Exception
+	
+		
+}

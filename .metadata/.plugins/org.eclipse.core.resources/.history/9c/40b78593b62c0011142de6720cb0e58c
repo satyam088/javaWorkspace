@@ -1,0 +1,11 @@
+package exceptionhandling;
+
+public class Starter {
+	void div() {
+		System.out.println(10/0);
+		System.out.println("HIIII");
+	}
+	public static void main(String args[]) {
+		
+	}
+}

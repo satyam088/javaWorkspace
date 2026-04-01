@@ -1,7 +1,0 @@
-package inheritanceDemo;
-
-public class Teacher {
-	void toWork() {
-		System.out.println("To Work");
-	}
-}

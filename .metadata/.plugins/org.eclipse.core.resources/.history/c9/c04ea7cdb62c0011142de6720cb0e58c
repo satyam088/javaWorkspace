@@ -1,0 +1,17 @@
+package exceptionhandling;
+
+public class Starter {
+	void div() {
+		try {
+			System.out.println(10/0);
+		}catch(Exception e) {
+			System.out.println(e);
+		}finally {
+			System.out.println("HIIII");
+		}
+	}
+	public static void main(String args[]) {
+		Starter d1 = new Starter();
+		d1.div();
+	}
+}

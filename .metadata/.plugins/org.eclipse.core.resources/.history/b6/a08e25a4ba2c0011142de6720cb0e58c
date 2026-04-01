@@ -1,0 +1,11 @@
+package exceptionhandling;
+
+public class BankAccount {
+	double balance;
+	 void deposit(double amt){
+		balance+=amt;
+	}
+	 void withdraw(double amt){
+			balance-=amt;
+		}
+}
